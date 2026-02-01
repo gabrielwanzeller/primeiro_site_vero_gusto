@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=AW-17749979652"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "AW-17749979652");
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Pré-carregamento das fontes (não bloqueia renderização) -->
+    <link
+      rel="preload"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      as="style"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript
+      ><link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    /></noscript>
+
+    <!-- Pré-conexão para reduzir latência -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Font Awesome carregando de forma assíncrona -->
+    <link
+      rel="preload"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      as="style"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript
+      ><link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    /></noscript>
+
+    <!-- Ícones do Google Material -->
+    <link
+      rel="preload"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      as="style"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript
+      ><link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    /></noscript>
+
+    <!-- Seu CSS local -->
+    <link rel="stylesheet" href="./style/style.css" />
+    <title>Vero Gusto – Rodízio de Pizza para Eventos em Brasília DF</title>
+    <link
+      rel="shortcut icon"
+      href="./image/favicon/favicon-vero-gusto-vg.png"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <header>
+      <!-- <h1>Vero Gusto Rodízio</h1> -->
+      <img
+        src="./image/logo/logo-vero-gusto-rodizio-pizza-brasilia.png"
+        alt="Vero Gusto Rodízio de Pizza para Eventos em Brasília DF"
+      />
+
+      <!-- Botão do menu hamburguer -->
+      <div class="menu-toggle" id="menu-toggle">
+        <span class="material-symbols-outlined">menu</span>
+      </div>
+
+      <ul id="header-navBar-ul">
+        <li><a href="#beneficio">Por que nós</a></li>
+        <li><a href="#comoFunciona">Como funciona</a></li>
+        <li><a href="#perguntas">Perguntas</a></li>
+        <li id="navBar-li-btn">
+          <a
+            href="https://wa.me/5561984494617?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Vero%20Gusto%20e%20quero%20consultar%20disponibilidade%20para%20meu%20evento"
+            ><i class="fa-brands fa-whatsapp"></i> Contato</a
+          >
+        </li>
+      </ul>
+    </header>
+    <main>
+      <section class="banner">
+        <div class="titleAndText-banner">
+          <h2>Seu evento merece uma experiência inesquecível</h2>
+          <p>
+            No seu evento em Brasília, leve o que realmente impressiona: pizza
+            artesanal de verdade, assada ao vivo em forno a 400°C e servida na
+            hora. <br />
+            <strong>Quentinha e impossível de esquecer.</strong>
+          </p>
+        </div>
+        <div class="cta-banner">
+          <button type="button" class="cta-btn">
+            Quero consultar disponibilidade
+          </button>
+          <p class="warning-btn">
+            *Vagas limitadas - reserve com antecedência.
+          </p>
+        </div>
+      </section>
+
+      <section class="beneficios" id="beneficio">
+        <div class="titleAndSubtitle-beneficios">
+          <h2>Por que nosso rodízio está transformando eventos em Brasília</h2>
+          <p>
+            Nosso rodízio é mais do que comida — é uma experiência completa que
+            transforma o clima do seu evento.
+          </p>
+        </div>
+
+        <div class="containerBeneficio">
+          <div class="beneficio">
+            <span class="material-symbols-outlined">local_fire_department</span>
+            <h3>Pizza na Pedra a 400°C</h3>
+            <p>
+              Sabor de uma verdadeira pizza napolitana, com crosta crocante e
+              massa macia, assada a 400°C.
+            </p>
+          </div>
+          <div class="beneficio">
+            <span class="material-symbols-outlined">chef_hat</span>
+            <h3>Equipe 100% Dedicada</h3>
+            <p>
+              Cuidamos de tudo no seu evento — você só aproveita e recebe
+              elogios.
+            </p>
+          </div>
+          <div class="beneficio">
+            <span class="material-symbols-outlined">local_pizza</span>
+            <h3>Fermentação Natural (48h)</h3>
+            <p>
+              Massa leve, com sabor incrível e feita com ingredientes premium.
+            </p>
+          </div>
+          <div class="beneficio">
+            <span class="material-symbols-outlined">hand_meal</span>
+            <h3>Rodízio Sem Limite</h3>
+            <p>Pizza à vontade, com variedade de sabores e serviço contínuo.</p>
+          </div>
+          <div class="beneficio">
+            <span class="material-symbols-outlined">celebration</span>
+            <h3>Ideal Para Impressionar</h3>
+            <p>
+              Perfeito para festas, casamentos e eventos corporativos em
+              Brasília.
+            </p>
+          </div>
+        </div>
+
+        <button type="button" class="cta-btn">
+          Quero consultar disponibilidade
+        </button>
+      </section>
+
+      <section class="problemaAndSolucao">
+        <section class="problemas">
+          <div class="titleAndSubtitle-problemas">
+            <h2>O Problema dos Buffets Tradicionais</h2>
+            <p>Você já participou de um evento assim? Provavelmente sim:</p>
+          </div>
+          <ul class="lista-problemas">
+            <li>
+              <i class="fa-solid fa-circle-xmark"></i> Chegam atrasados e
+              colocam o evento em risco
+            </li>
+            <li>
+              <i class="fa-solid fa-circle-xmark"></i> A comida acaba ou chega
+              fria na mesa
+            </li>
+            <li>
+              <i class="fa-solid fa-circle-xmark"></i> O anfitrião precisa
+              resolver imprevistos o tempo todo
+            </li>
+            <li>
+              <i class="fa-solid fa-circle-xmark"></i> Deixam o local sujo e
+              desorganizado depois
+            </li>
+            <li>
+              <i class="fa-solid fa-circle-xmark"></i> Você paga caro e ainda
+              passa estresse
+            </li>
+          </ul>
+        </section>
+        <section class="solucao">
+          <h2>Tranquilidade Total do Início ao Fim</h2>
+          <ul class="lista-beneficios">
+            <li>
+              <i class="fa-solid fa-circle-check"></i>
+              <strong>Pontualidade garantida</strong> - Chegamos sempre com
+              antecedência
+            </li>
+            <li>
+              <i class="fa-solid fa-circle-check"></i>
+              <strong>Confirmação real do evento</strong> - Equipe confirmada e
+              comprometida
+            </li>
+            <li>
+              <i class="fa-solid fa-circle-check"></i>
+              <strong>Serviço farto e contínuo</strong> - Comida sempre quente e
+              disponível
+            </li>
+            <li>
+              <i class="fa-solid fa-circle-check"></i>
+              <strong>Limpeza total após o evento</strong> - Deixamos o espaço
+              como encontramos
+            </li>
+            <li>
+              <i class="fa-solid fa-circle-check"></i>
+              <strong>Ingredientes premium</strong> - Só fornecedores
+              selecionados
+            </li>
+            <li>
+              <i class="fa-solid fa-circle-check"></i>
+              <strong>Zero preocupação </strong> - Você curte, a gente cuida de
+              tudo
+            </li>
+          </ul>
+          <button type="button" class="cta-btn">
+            Quero um evento sem preocupações
+          </button>
+        </section>
+      </section>
+
+      <!--: Como Funciona?  -->
+      <section class="comoFunciona" id="comoFunciona">
+        <div class="text-comoFunciona">
+          <div class="textAndHeadline-comoFunciona">
+            <h2>Como funciona?</h2>
+            <p><strong>Mais simples do que você imagina</strong></p>
+          </div>
+          <p>
+            <strong>Imagine:</strong> seus convidados chegando e sentindo o
+            aroma da pizza assando. O forno está pronto, a equipe trabalhando, e
+            em poucos minutos as primeiras fatias quentinhas começam a circular.
+          </p>
+          <p>
+            <strong
+              >Você está tranquilo, aproveitando o momento sem se preocupar com
+              nada.</strong
+            >
+          </p>
+        </div>
+        <section class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <h3>Entre em contato</h3>
+              <p>
+                Conte sobre seu evento: data, local e número de convidados.
+                Montamos uma proposta personalizada.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <h3>Escolha seu cardápio</h3>
+              <p>Personalize o menu com seus sabores de pizza favoritos.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <h3>Nós vamos até você</h3>
+              <p>
+                Levamos forno profissional, ingredientes frescos do dia, equipe
+                uniformizada e toda estrutura necessária.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <button type="button" class="cta-btn">
+          Solicitar proposta personalizada
+        </button>
+      </section>
+
+      <!--: Depoimentos  -->
+      <section class="depoimentos">
+        <h2>O que nossos clientes dizem</h2>
+
+        <section class="textDepoimento">
+          <div class="boxDepoimento">
+            <div class="avaliacao">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M5.825 21L7.45 13.975L2 9.25L9.2 8.625L12 2L14.8 8.625L22 9.25L16.55 13.975L18.175 21L12 17.275L5.825 21Z"
+                  fill="#FFD440"
+                />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M5.825 21L7.45 13.975L2 9.25L9.2 8.625L12 2L14.8 8.625L22 9.25L16.55 13.975L18.175 21L12 17.275L5.825 21Z"
+                  fill="#FFD440"
+                />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M5.825 21L7.45 13.975L2 9.25L9.2 8.625L12 2L14.8 8.625L22 9.25L16.55 13.975L18.175 21L12 17.275L5.825 21Z"
+                  fill="#FFD440"
+                />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M5.825 21L7.45 13.975L2 9.25L9.2 8.625L12 2L14.8 8.625L22 9.25L16.55 13.975L18.175 21L12 17.275L5.825 21Z"
+                  fill="#FFD440"
+                />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M5.825 21L7.45 13.975L2 9.25L9.2 8.625L12 2L14.8 8.625L22 9.25L16.55 13.975L18.175 21L12 17.275L5.825 21Z"
+                  fill="#FFD440"
+                />
+              </svg>
+            </div>
+            <p>- Fernanda M., Asa Sul • Evento familiar</p>
+            <p>
+              “A massa é incrível, leve e saborosa. Todo mundo comentou! Minha
+              família adorou todos os sabores.
+              <strong
+                >Foi sucesso total, só tenho a agradecer ao Gabriel.</strong
+              >”
+            </p>
+          </div>
+          <div class="boxDepoimento">
+            <div class="avaliacao">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M5.825 21L7.45 13.975L2 9.25L9.2 8.625L12 2L14.8 8.625L22 9.25L16.55 13.975L18.175 21L12 17.275L5.825 21Z"
+                  fill="#FFD440"
+                />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M5.825 21L7.45 13.975L2 9.25L9.2 8.625L12 2L14.8 8.625L22 9.25L16.55 13.975L18.175 21L12 17.275L5.825 21Z"
+                  fill="#FFD440"
+                />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M5.825 21L7.45 13.975L2 9.25L9.2 8.625L12 2L14.8 8.625L22 9.25L16.55 13.975L18.175 21L12 17.275L5.825 21Z"
+                  fill="#FFD440"
+                />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M5.825 21L7.45 13.975L2 9.25L9.2 8.625L12 2L14.8 8.625L22 9.25L16.55 13.975L18.175 21L12 17.275L5.825 21Z"
+                  fill="#FFD440"
+                />
+              </svg>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+              >
+                <path
+                  d="M5.825 21L7.45 13.975L2 9.25L9.2 8.625L12 2L14.8 8.625L22 9.25L16.55 13.975L18.175 21L12 17.275L5.825 21Z"
+                  fill="#FFD440"
+                />
+              </svg>
+            </div>
+            <p>- Carlos A., Lago Sul • Evento corporativo</p>
+            <p>
+              “Pizza incrível! Sabor autêntico e massa perfeita. Atendimento
+              impecável, tudo feito com muito capricho e profissionalismo.
+              <strong>Recomendo de olhos fechados.</strong>”
+            </p>
+          </div>
+        </section>
+
+        <!--: Colocar vídeo aqui -->
+        <img
+          src="./video/Vídeo.png"
+          alt="Vídeo da Vero Gusto fazendo rodízio de pizza em evento em Brasília DF"
+        />
+
+        <button type="button" class="cta-btn">Quero no meu evento</button>
+      </section>
+
+      <!--: Cardápio  -->
+      <section class="cardapio">
+        <h2>Sabores que encantam (alguns do nosso cardápio)</h2>
+
+        <section class="cardapio-lista">
+          <h3>Entradas</h3>
+          <ul class="ul-cardapio">
+            <li>
+              <span class="material-symbols-outlined">hand_meal</span>
+              <strong>Bruschetta Tradicional –</strong> Pão italiano levemente
+              tostado, coberto com tomate fresco, alho, azeite e manjericão.
+            </li>
+            <li>
+              <span class="material-symbols-outlined">hand_meal</span>
+              <strong>Focaccia com Pâté de Frango –</strong> Focaccia artesanal
+              servida com pâté cremoso de frango temperado.
+            </li>
+            <li>
+              <span class="material-symbols-outlined">hand_meal</span>
+              <strong>Rotolino de Calabresa –</strong> Massa de pizza artesanal
+              recheada com calabresa refogada no alho e azeite, com toque de
+              orégano e mussarela.
+            </li>
+          </ul>
+        </section>
+
+        <section class="cardapio-lista">
+          <h3>Pizzas</h3>
+          <ul class="ul-cardapio">
+            <li>
+              <span class="material-symbols-outlined">local_pizza</span>
+              <strong>Calabresa Tradicional –</strong> Molho pomodoro, mussarela
+              e calabresa em rodelas.
+            </li>
+            <li>
+              <span class="material-symbols-outlined">local_pizza</span>
+              <strong>Marguerita –</strong> Pomodoro, mussarela, tomate fresco e
+              manjericão.
+            </li>
+            <li>
+              <span class="material-symbols-outlined">local_pizza</span>
+              <strong>Frango com Catupiry –</strong> Frango desfiado com
+              Catupiry original e toque de orégano.
+            </li>
+            <!-- <li><span class="material-symbols-outlined">local_pizza</span> <strong>Pizza de Alho no Azeite e Parmesão –</strong> Alho laminado no azeite suave com parmesão e molho pomodoro.</li> -->
+            <li>
+              <span class="material-symbols-outlined">local_pizza</span>
+              <strong>Calabresa Tentação –</strong> Calabresa com mussarela e
+              geleia de pimenta.
+            </li>
+            <li>
+              <span class="material-symbols-outlined">local_pizza</span>
+              <strong>Bacon –</strong> Mussarela, bacon crocante e toque de
+              orégano.
+            </li>
+            <li>
+              <span class="material-symbols-outlined">local_pizza</span>
+              <strong>Portuguesa –</strong> Calabresa, presunto, ovo, cebola,
+              azeitona, orégano e pimentão.
+            </li>
+
+            <li>
+              <span class="material-symbols-outlined">local_pizza</span>
+              <strong>Pizza de Abobrinha –</strong> Abobrinha fatiada com
+              parmesão, Catupiry, azeite e orégano.
+            </li>
+            <li>
+              <span class="material-symbols-outlined">local_pizza</span>
+              <strong>Diavoletta –</strong> Pomodoro, calabresa, mussarela,
+              cebola roxa, pimenta biquinho e redução de vinagre balsâmico.
+            </li>
+            <li>
+              <span class="material-symbols-outlined">local_pizza</span>
+              <strong>Carne Seca –</strong> Carne seca desfiada, molho pomodoro,
+              queijo mussarela, Catupiry e pimenta biquinho.
+            </li>
+            <li>
+              <span class="material-symbols-outlined">local_pizza</span>
+              <strong>Quatro Queijos –</strong> Queijo mussarela, parmesão,
+              gorgonzola, queijo de búfala.
+            </li>
+          </ul>
+        </section>
+
+        <section class="cardapio-lista">
+          <h3>Sobremesas</h3>
+          <ul class="ul-cardapio">
+            <li>
+              <span class="material-symbols-outlined">bakery_dining</span>
+              <strong>Pizza de Banana com Canela –</strong> Banana fatiada,
+              canela e açúcar mascavo sobre base de pizza artesanal.
+            </li>
+            <li>
+              <span class="material-symbols-outlined">bakery_dining</span>
+              <strong>Pizza de Chocolate com morando –</strong> Cobertura
+              generosa de chocolate derretido com morango sobre massa crocante.
+            </li>
+            <li>
+              <span class="material-symbols-outlined">bakery_dining</span>
+              <strong>Chocolate com M&M’s –</strong> Cobertura generosa de
+              chocolate derretido com M&M’s sobre massa crocante.
+            </li>
+            <li>
+              <span class="material-symbols-outlined">bakery_dining</span>
+              <strong>Pizza de Chocolate com Chocolate Branco –</strong> Dupla
+              camada de chocolates derretidos para um sabor equilibrado.
+            </li>
+            <li>
+              <span class="material-symbols-outlined">bakery_dining</span>
+              <strong>Pizza de Banana com Chocolate Branco e Canela –</strong>
+              Banana caramelizada, chocolate branco e toque final de canela.
+            </li>
+          </ul>
+        </section>
+        <button type="button" class="cta-btn">
+          Montar meu cardápio personalizado
+        </button>
+      </section>
+
+      <!--: Perguntas Frequentes  -->
+      <section class="perguntas" id="perguntas">
+        <h2>Perguntas Frequentes</h2>
+
+        <div class="faq">
+          <div class="faq-item">
+            <div class="faq-question">
+              Como sei se o valor cabe no meu orçamento?
+              <span class="material-symbols-outlined">keyboard_arrow_down</span>
+            </div>
+            <div class="faq-answer">
+              Cada evento é único. Quando você preenche o formulário,
+              conseguimos entender exatamente o que você precisa e te enviamos
+              um valor feito sob medida, sem estimativas genéricas.
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              Quantas pessoas vocês atendem?
+              <span class="material-symbols-outlined">keyboard_arrow_down</span>
+            </div>
+            <div class="faq-answer">
+              Nosso serviço é ideal para eventos de 12 a 60 pessoas. Para
+              eventos maiores, consulte disponibilidade especial.
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              Vocês realmente levam tudo mesmo?
+              <span class="material-symbols-outlined">keyboard_arrow_down</span>
+            </div>
+            <div class="faq-answer">
+              Tudo que iremos utilizar para a produção das pizzas. <br />
+              Forno, equipe, ingredientes, utensílios, estrutura completa. Você
+              só precisa do espaço e vontade de impressionar.
+              <br />
+              <strong>Importante:</strong> não lavamos pratos, copos ou taças
+              utilizados pelos convidados.
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              Quanto tempo dura o rodízio?
+              <span class="material-symbols-outlined">keyboard_arrow_down</span>
+            </div>
+            <div class="faq-answer">
+              Padrão de 2h30 a 3h de serviço contínuo. Podemos estender conforme
+              necessidade do seu evento.
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              Atendem em condomínios e áreas externas?
+              <span class="material-symbols-outlined">keyboard_arrow_down</span>
+            </div>
+            <div class="faq-answer">
+              Sim! Casas, salões de festa, áreas de lazer, chácaras, empresas,
+              clubes. Se há espaço, há pizza.
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              Posso escolher os sabores?
+              <span class="material-symbols-outlined">keyboard_arrow_down</span>
+            </div>
+            <div class="faq-answer">
+              Sim! Montamos o cardápio junto com você, respeitando preferências
+              e restrições alimentares dos convidados.
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              Como funciona o pagamento?
+              <span class="material-symbols-outlined">keyboard_arrow_down</span>
+            </div>
+            <div class="faq-answer">
+              Sinal para reserva da data + saldo antes do evento. Aceitamos PIX,
+              transferência e cartão.
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              Tem algum contrato?
+              <span class="material-symbols-outlined">keyboard_arrow_down</span>
+            </div>
+            <div class="faq-answer">
+              Sim. Trabalhamos com um contrato simples e transparente, que
+              garante segurança para ambas as partes. <br />
+              Ele confirma a data, os serviços inclusos e todas as condições
+              combinadas — sem burocracia. <br />
+              Assim, você tem tranquilidade total do início ao fim.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              Vocês fazem a limpeza?
+              <span class="material-symbols-outlined">keyboard_arrow_down</span>
+            </div>
+            <div class="faq-answer">
+              Sim! Nossa equipe deixa o local limpo e organizado após o evento.
+              Retiramos toda a estrutura, resíduos e utensílios utilizados —
+              você não precisa se preocupar com nada. <br />
+              <strong>Importante:</strong> não lavamos pratos, copos ou taças
+              utilizados pelos convidados.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-question">
+              Estão inclusos os utensílios para os convidados?
+              <span class="material-symbols-outlined">keyboard_arrow_down</span>
+            </div>
+            <div class="faq-answer">
+              Não. Nós levamos toda a estrutura do serviço (forno, ingredientes
+              e utensílios operacionais da equipe). <br />
+              <strong
+                >Os pratos, talheres e taças dos convidados são responsabilidade
+                do contratante.</strong
+              >
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="cta-btn">
+          Fale com a equipe e garanta sua data
+        </button>
+      </section>
+
+      <!--: Carrossel de imagem  -->
+      <section class="galeria">
+        <h2>Um pouco do nosso sabor em imagens</h2>
+
+        <div class="carousel-container">
+          <button class="prev">&#10094;</button>
+          <div class="carousel">
+            <div class="carousel-track">
+              <img
+                src="./image/galeria/pizza-quatro-queijos-rodizio-pizza.png"
+                alt="Rodízio de pizza da Vero Gusto em evento em Brasília DF"
+                class="carousel-img"
+                loading="lazy"
+              />
+              <img
+                src="./image/galeria/pizza-napolitana-calabresa-vero-gusto-rodizio-evento.png"
+                alt="Pizza artesanal da Vero Gusto servida em rodízio para eventos"
+                class="carousel-img"
+                loading="lazy"
+              />
+              <img
+                src="./image/galeria/panuozzo-frango-com-catupiry-rodizio-para-evento.png"
+                alt="Forno a 400 graus da Vero Gusto em evento em Brasília DF"
+                class="carousel-img"
+                loading="lazy"
+              />
+              <img
+                src="./image/galeria/pizza-marguerita-evento-rodizio-pizza-brasilia.png"
+                alt="Pizza de marguerita no forno a lenha em evento de pizza em Brasília"
+                class="carousel-img"
+                loading="lazy"
+              />
+              <img
+                src="./image/galeria/foto-pizza-marguerita-queijo-bufala.png"
+                alt="Pizza napolitana de marguerita com queijo de búfala com longa Fermentação"
+                class="carousel-img"
+                loading="lazy"
+              />
+              <img
+                src="./image/galeria/calebresa-com-cebola-roxa-pizza-napolitana-evento-brasília.png"
+                alt="Pizza napolitana de calabresa com cebola roxa em evento de casamento em Brasília DF"
+                class="carousel-img"
+                loading="lazy"
+              />
+              <img
+                src="./image/galeria/rotolina-calabresa-queijo-massa-longa-fermentacao.png"
+                alt="Rotolina de calabresa com queijo e massa de longa de Fermentação Rodizio de pizza em Brasília"
+                class="carousel-img"
+                loading="lazy"
+              />
+              <img
+                src="./image/galeria/frango-com-catupiry-massa-longa-fermentacao-rodizio.png"
+                alt="Frango com Catupiry massa de longa Fermentação Pomodoro Italiano Rodízio em Brasília"
+                class="carousel-img"
+                loading="lazy"
+              />
+              <img
+                src="./image/galeria/focaccia-com-tomate-cereja.png"
+                alt="Focaccia com tomate cereja rodízio Brasilía"
+                class="carousel-img"
+                loading="lazy"
+              />
+              <img
+                src="./image/galeria/pizza-napolitana-doce-nutella-com-morango-chocolate.png"
+                alt="pizza-napolitana-doce-nutella-com-morango-chocolate"
+                class="carousel-img"
+                loading="lazy"
+              />
+              <img
+                src="./image/galeria/pizza-calabresa-napolitana.png"
+                alt="Pizza napolitana de calabresa feita no forno a 400 graus Rodizio Brasilía"
+                class="carousel-img"
+                loading="lazy"
+              />
+              <img
+                src="./image/galeria/pizza-doce-banana-com-canela.png"
+                alt="Pizza doce napolitana banana com canela rodízio em Brasilía Df Vero Gusto"
+                class="carousel-img"
+                loading="lazy"
+              />
+            </div>
+          </div>
+          <button class="next">&#10095;</button>
+        </div>
+
+        <button type="button" class="cta-btn">
+          Quero levar esse sabor pro meu evento
+        </button>
+      </section>
+
+      <!--: Região Atendimento  -->
+      <section class="regiaoAtendimento">
+        <div class="containerRegiaoAtedimento">
+          <div class="textContainer-RegiaoAtedimento">
+            <h2>Atendemos toda Brasília e região</h2>
+            <div class="textRegiaoAtendimento">
+              <p>
+                Levamos nossa estrutura completa de pizzaria para eventos em
+                todo o Distrito Federal.
+              </p>
+              <p>
+                Atendemos em Águas Claras, Plano Piloto, Lago Sul, Lago Norte,
+                Guará, Taguatinga e demais regiões do DF.
+              </p>
+              <div class="escassezRegiaoAtedimento">
+                <p>Agenda limitada, especialmente nos fins de semana.</p>
+                <p>Reserve com antecedência e garanta sua data.</p>
+              </div>
+            </div>
+            <button type="button" class="cta-btn">
+              Consultar agenda para minha região
+            </button>
+          </div>
+          <div class="imageContainer-regiaoAtendimento">
+            <!--: Colocar imagem -->
+            <img
+              src="./image/regiaoAtendimento/mapa-atendimento-vero-gusto-brasilia-df.webp"
+              alt="Mapa de atendimento da Vero Gusto para rodízio de pizza em eventos em Brasília DF"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <h2>Vero Gusto</h2>
+
+      <div id="logo-footer">
+        <img
+          src="./image/logo/logo-vero-gusto-rodizio-pizza-brasilia.png"
+          alt="Vero Gusto Rodízio de Pizza para Eventos em Brasília DF"
+        />
+      </div>
+
+      <section class="social-icon-footer">
+        <a href=""
+          ><i class="fa-brands fa-whatsapp"></i>
+          <p>61 984494617</p></a
+        >
+        <a href="https://www.instagram.com/verogusto.eventos/"
+          ><i class="fa-brands fa-instagram"></i>
+          <p>@verogusto.eventos</p></a
+        >
+        <a href="mailto:contato@verogusto.com.br"
+          ><p class="email-footer">
+            <i class="fa-regular fa-envelope"></i> contato@verogusto.com.br
+          </p></a
+        >
+      </section>
+
+      <p class="descricao">
+        Rodízio de pizza artesanal em eventos de Brasília – DF
+      </p>
+
+      <p class="cta">
+        Leve o sabor da pizza artesanal para o seu evento.<br />
+        <strong>Agende agora e garanta sua data!</strong>
+      </p>
+
+      <p class="copyright">© 2025 Vero Gusto. Todos os direitos reservados.</p>
+    </footer>
+    <script src="./js/script.js" defer></script>
+  </body>
+</html>
